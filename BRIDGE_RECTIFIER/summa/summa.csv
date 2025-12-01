@@ -1,0 +1,8 @@
+"Reference","Qty","Value","DNP","Exclude from BOM","Exclude from Board","Footprint","Datasheet"
+"C1","1","50v/1000uf","","","","Capacitor_THT:CP_Radial_D10.0mm_P5.00mm","~"
+"C2","1","100uf","","","","Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm","~"
+"D1,D2,D3,D4","4","1N4007","","","","Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal","http://www.vishay.com/docs/88503/1n4001.pdf"
+"D5","1","LED","","","","LED_THT:LED_D3.0mm","~"
+"J1","1","AC input","","","","Connector_PinHeader_1.00mm:PinHeader_1x02_P1.00mm_Vertical","~"
+"J2","1","DC output","","","","Connector_PinHeader_1.00mm:PinHeader_1x02_P1.00mm_Vertical","~"
+"R1","1","1k","","","","Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Vertical","~"
